@@ -1,0 +1,23 @@
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+db.sqlite3
+*.media/
+*.static/
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
